@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS Variables ──────────────────────────────────────────────────────── */
+:root {
+  --accent: #FF6B35;
+  --accent-hover: #FF8555;
+}
+
+/* ─── Base resets ────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0B0D14;
+  color: #E8EAED;
+  font-family: 'Outfit', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── React Flow overrides ───────────────────────────────────────────────── */
+.react-flow__renderer { background: transparent !important; }
+
+.react-flow__controls {
+  background: #10131C !important;
+  border: 1px solid #252A3D !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4) !important;
+}
+
+.react-flow__controls-button {
+  background: #10131C !important;
+  border-color: #252A3D !important;
+  color: #A8ADBF !important;
+  transition: background 0.15s, color 0.15s;
+}
+
+.react-flow__controls-button:hover {
+  background: #1E2333 !important;
+  color: #E8EAED !important;
+}
+
+.react-flow__controls-button svg { fill: currentColor !important; }
+
+.react-flow__minimap {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.react-flow__edge-path {
+  stroke: #2E3450;
+  stroke-width: 2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #FF6B35;
+}
+
+.react-flow__edge-path.animated {
+  animation: dashOffset 30s linear infinite;
+}
+
+.react-flow__connection-path {
+  stroke: #FF6B35 !important;
+  stroke-width: 2 !important;
+}
+
+.react-flow__handle {
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.react-flow__handle:hover {
+  transform: scale(1.4);
+  box-shadow: 0 0 0 4px rgba(255,107,53,0.2);
+}
+
+/* ─── Scrollbar styling ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #252A3D; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #2E3450; }
+
+/* ─── Date input fix ─────────────────────────────────────────────────────── */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.5);
+  cursor: pointer;
+}
+
+/* ─── Range slider ───────────────────────────────────────────────────────── */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: #1E2333;
+  border-radius: 99px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #F59E0B;
+  cursor: pointer;
+  border: 2px solid #0B0D14;
+  box-shadow: 0 0 6px rgba(245,158,11,0.4);
+}
