@@ -2,7 +2,7 @@
 
 A fully functional prototype for Tredence Studio's Full Stack Engineering Intern case study.
 
-**Stack:** React 18 · TypeScript · Vite · React Flow · Zustand · Tailwind CSS
+**Stack:** React  · TypeScript · Vite · React Flow · Zustand · Tailwind CSS
 
 ---
 
